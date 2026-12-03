@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "username": "aditya",
+    "passwordHash": "fbf53bdca6a88d8a115753f51e0fa94e:e1e75c92cd5cd64346391aa81271305d1d4be3637ed7feb994e99cf4dc8dbbdd3b66ac87fc69134acf5f956480f3464052d064540863dd0fcd9dbed06ad6750a",
+    "role": "admin",
+    "stats": {
+      "attempts": 1,
+      "solved": 1,
+      "bestStreak": 1,
+      "streak": 1
+    },
+    "createdAt": "2026-12-03T15:14:12.067Z"
+  }
+]
