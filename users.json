@@ -5,11 +5,24 @@
     "passwordHash": "fbf53bdca6a88d8a115753f51e0fa94e:e1e75c92cd5cd64346391aa81271305d1d4be3637ed7feb994e99cf4dc8dbbdd3b66ac87fc69134acf5f956480f3464052d064540863dd0fcd9dbed06ad6750a",
     "role": "admin",
     "stats": {
+      "attempts": 2,
+      "solved": 2,
+      "bestStreak": 2,
+      "streak": 2
+    },
+    "createdAt": "2026-12-03T15:14:12.067Z"
+  },
+  {
+    "id": 2,
+    "username": "aditya1",
+    "passwordHash": "fcf918021d32f36c4e61b764c693ddac:a862ee09fdac16a6879afe7101194c9ffd8af8d213da8f9ffa6b352193945caec649855e576eb48ee8dbed2925c96196a512659fa19833882bfea8070eed3096",
+    "role": "player",
+    "stats": {
       "attempts": 1,
       "solved": 1,
       "bestStreak": 1,
       "streak": 1
     },
-    "createdAt": "2026-12-03T15:14:12.067Z"
+    "createdAt": "2026-12-03T15:31:52.257Z"
   }
 ]
